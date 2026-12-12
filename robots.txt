@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malvii-vikas-06.github.io/sitemap.xml
