@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://malvii-vikas-06.github.io/</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://malvii-vikas-06.github.io/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://malvii-vikas-06.github.io/assets/profile/profile.webp</image:loc>
+      <image:title>Vikas Malviya — Aspiring Software Tester</image:title>
+      <image:caption>Portrait of Vikas Malviya, Final-Year B.Sc. Computer Science Student in Vasai, Maharashtra, India</image:caption>
+    </image:image>
+  </url>
 </urlset>

@@ -1,0 +1,17 @@
+# Exclude development, test suites, reports, screenshots, backups and legacy backend scripts
+.env
+.env.*
+*.log
+*.map
+.DS_Store
+Thumbs.db
+node_modules/
+backup_original/
+tests/
+reports/
+screenshots/
+submit.php
+assets/projects/
+assets/qa/
+assets/*/README.txt
+PORTFOLIO_UPDATE_GUIDE.md
